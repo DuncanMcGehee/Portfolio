@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duncan McGehee | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Duncan McGehee, a Computer Science and Finance student building React apps, automation and data tools." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#top">dm<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="eyebrow">&gt; hello, world</p>
+      <h1>Duncan McGehee</h1>
+      <p class="tagline">Computer Science &amp; Finance student building web apps, automation and data tools.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a class="btn" href="https://github.com/DuncanMcGehee" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2><span>01.</span> About me</h2>
+      <p>
+        I'm a Computer Science and Finance major at Belmont Abbey College (expected May 2027) with a 3.86 GPA,
+        and I play NCAA volleyball. I like building tools that turn messy information into something people can act on,
+        and I like making sure those tools are reliable.
+      </p>
+      <p>
+        This past summer I worked as a Development &amp; AI Automation Intern at Institute Success, where I rebuilt
+        production website endpoints and wrote Playwright monitoring that alerted the team when the site broke.
+        On the volleyball team I built Python tools that tracked performance trends. My newest project, BacklogBuddy,
+        applies the same habits to a front-end product.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2><span>02.</span> Projects</h2>
+
+      <article class="project featured">
+        <div class="project-text">
+          <p class="label">Featured project</p>
+          <h3>BacklogBuddy</h3>
+          <p class="subtitle">A secure, tested React app for tracking a game backlog</p>
+          <p>
+            Users search the RAWG game catalog, save games to a personal backlog, and track each one as
+            Backlog, Playing or Completed. Behind that is registration and login with JWT-style session tokens,
+            salted password hashing, protected routes, an admin view, and defenses against XSS and CSRF.
+            It also has API retry logic, a mobile-first responsive layout, and 117 automated tests with about 98% coverage.
+          </p>
+          <p>
+            <strong>Challenge:</strong> designing authentication without a backend. I had to decide what could safely
+            be done in the browser and document the limits honestly in the README. Testing async crypto, timers and
+            per-user state taught me to write tests that fail for the right reasons.
+          </p>
+          <ul class="tags" aria-label="Technologies used">
+            <li>React</li><li>Vite</li><li>React Router</li><li>Context API</li><li>RAWG API</li>
+            <li>Vitest</li><li>React Testing Library</li><li>Vercel</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn primary" href="https://backlog-buddy-five.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/DuncanMcGehee/BacklogBuddy" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+        <div class="shots">
+          <figure>
+            <img src="images/home.png" alt="BacklogBuddy home page showing a grid of popular games" loading="lazy" onerror="this.closest('figure').hidden=true" />
+            <figcaption>Home: search and browse games</figcaption>
+          </figure>
+          <figure>
+            <img src="images/backlog.png" alt="BacklogBuddy backlog page with status filters" loading="lazy" onerror="this.closest('figure').hidden=true" />
+            <figcaption>Backlog: filter by status</figcaption>
+          </figure>
+          <figure>
+            <img src="images/mobile-menu.png" alt="BacklogBuddy mobile navigation menu" loading="lazy" onerror="this.closest('figure').hidden=true" />
+            <figcaption>Responsive mobile menu</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project small">
+          <h3>Volleyball Analytics: What Goes With Winning?</h3>
+          <p>A Python program that downloads my team's public box scores, turns every rally into data, and ranks which stats go with winning a set. Across 99 sets, hitting efficiency had the strongest link to winning (r = +0.69), while service errors barely separated wins from losses.</p>
+          <ul class="tags" aria-label="Technologies used"><li>Python</li><li>pandas</li><li>BeautifulSoup</li><li>pytest</li></ul>
+          <div class="project-links">
+            <a class="btn" href="https://github.com/DuncanMcGehee/volleyball-analytics" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </article>
+        <article class="project small">
+          <h3>Financial Market Dashboard <span class="status">in development</span></h3>
+          <p>A data analytics dashboard that uses financial market data to visualize trends, performance metrics and investment insights.</p>
+          <ul class="tags" aria-label="Technologies used"><li>Data visualization</li><li>Financial analysis</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2><span>03.</span> Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul><li>Python</li><li>JavaScript</li><li>Java</li><li>C</li><li>SQL</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Front-end</h3>
+          <ul><li>React</li><li>Vite</li><li>React Router</li><li>Context API</li><li>Responsive design</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; testing</h3>
+          <ul><li>Git</li><li>GitHub</li><li>Vercel</li><li>Vitest</li><li>React Testing Library</li><li>Playwright</li><li>SQLite</li><li>Ubuntu / Linux</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; analytics</h3>
+          <ul><li>Claude &amp; Claude Code</li><li>Excel</li><li>Financial analysis</li><li>Data visualization</li><li>Database design</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2><span>04.</span> Experience</h2>
+      <div class="timeline">
+        <article>
+          <h3>Development &amp; AI Automation Intern <span>Institute Success</span></h3>
+          <p class="dates">May 2026 – July 2026</p>
+          <ul>
+            <li>Rebuilt and deployed more than 60 production website endpoints.</li>
+            <li>Managed 1,000+ URL redirects during a large site restructuring.</li>
+            <li>Built Playwright monitoring that tested production endpoints and sent real-time alerts on errors.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Opposite / Pin Hitter <span>Belmont Abbey NCAA Volleyball</span></h3>
+          <p class="dates">August 2023 – Present</p>
+          <ul>
+            <li>Maintain a 3.86 GPA while managing a 20+ hour weekly training and competition schedule.</li>
+            <li>Designed Python-based statistical tracking tools to support team decision-making.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Founder <span>Professional Development Club</span></h3>
+          <p class="dates">August 2025 – Present</p>
+          <ul>
+            <li>Created and led a student organization focused on career readiness, networking and professional communication.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2><span>05.</span> Contact</h2>
+      <p>I'm open to internships and entry-level opportunities. The best way to reach me is email.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:duncanmcgehee26@gmail.com">duncanmcgehee26@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/duncan-mcgehee" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/DuncanMcGehee" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Duncan McGehee. Built with HTML and CSS.</p>
+  </footer>
+</body>
+</html>
